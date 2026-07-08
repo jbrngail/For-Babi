@@ -1,0 +1,21 @@
+.fade{
+opacity:0;
+transform:translateY(20px);
+animation:show 1s forwards;
+}
+
+.delay1{animation-delay:1s;}
+.delay2{animation-delay:3s;}
+.delay3{animation-delay:5s;}
+.delay4{animation-delay:7s;}
+
+@keyframes show{
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}

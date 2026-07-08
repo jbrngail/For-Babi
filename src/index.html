@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Gift For You 🌸</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Quicksand',sans-serif;
+}
+
+body{
+background:linear-gradient(180deg,#fff5f8,#fffdf9,#f6fbff);
+overflow:hidden;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+color:#555;
+}
+
+.container{
+width:90%;
+max-width:700px;
+text-align:center;
+padding:40px;
+}
+
+.step{
+display:none;
+animation:fade 1.2s ease;
+}
+
+.show{
+display:block;
+}
+
+h1{
+font-size:3rem;
+margin-bottom:20px;
+color:#ff6b95;
+}
+
+p{
+font-size:1.3rem;
+line-height:1.8;
+margin:15px 0;
+}
+
+button{
+margin-top:35px;
+padding:15px 45px;
+border:none;
+border-radius:50px;
+background:#ff6b95;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.big{
+font-size:90px;
+margin:20px 0;
+animation:pulse 1.5s infinite;
+}
+
+.flowers{
+font-size:80px;
+animation:bloom 1.5s ease;
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes pulse{
+
+0%,100%{transform:scale(1);}
+50%{transform:scale(1.08);}
+
+}
+
+@keyframes bloom{
+
+0%{
+transform:scale(0);
+opacity:0;
+}
+
+100%{
+transform:scale(1);
+opacity:1;
+}
+
+}
+
+.heart{
+
+position:absolute;
+font-size:24px;
+animation:float 8s linear forwards;
+
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh);
+opacity:0;
+}
+
+}
+
+footer{
+
+margin-top:40px;
+color:#999;
+
+}
+
+@media(max-width:700px){
+
+h1{
+font-size:2.1rem;
+}
+
+.big{
+font-size:65px;
+}
+
+.flowers{
+font-size:60px;
+}
+
+p{
+font-size:1.1rem;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="step show" id="step1">
+
+<h1>Hi, Babi 🌸</h1>
+
+<p>I made a little something for you.</p>
+
+<p>Ready?</p>
+
+<button onclick="next(2)">Open My Gift 🎁</button>
+
+</div>
+
+<div class="step" id="step2">
+
+<div class="big">🤗</div>
+
+<h1>A Virtual Hug</h1>
+
+<p>
+If I could...
+I'd give you the biggest hug right now.
+</p>
+
+<button onclick="next(3)">
+Continue →
+</button>
+
+</div>
+
+<div class="step" id="step3">
+
+<div class="flowers">
+🌱
+</div>
+
+<h1>Watch...</h1>
+
+<p>The flowers are growing!</p>
+
+</div>
+
+<div class="step" id="step4">
+
+<div class="flowers">
+💐
+</div>
+
+<h1>These are for you.</h1>
+
+<p>
+
+Because...
+
+you deserve kindness.
+
+you deserve happiness.
+
+and you deserve flowers.
+
+</p>
+
+<button onclick="next(5)">
+Read My Letter 💌
+</button>
+
+</div>
+
+<div class="step" id="step5">
+
+<h1>❤️</h1>
+
+<p>
+
+I know things have been really hard lately, and I wish I knew exactly what to say to make everything better. The truth is... I don't.
+
+</p>
+
+<button onclick="next(6)">
+Keep Reading →
+</button>
+
+</div>
+
+<div class="step" id="step6">
+
+<h1>❤️</h1>
+
+<p>
+
+But I hope you know this
+
+</p>
+
+  <button onclick="next(7)">
+You're Doing Great →
+</button>
+
+</div>
+
+  <div class="step" id="step7">
+
+<h1>❤️</h1>
+
+<p>
+
+You don't have to go through it alone.
+
+</p>
+
+     <button onclick="next(8)">
+There's More →
+</button>
+
+</div>
+
+  <div class="step" id="step8">
+  
+<h1>💖</h1>
+
+    <p>
+
+You don't have to pretend you're okay with me. If you want to talk, I'll listen. If you don't want to talk, I'll still stay. If all you need is someone to sit with you in silence, I'm here for that too.
+
+</p>
+
+    <button onclick="next(9)">
+A Little More →
+</button>
+
+</div>
+
+  <div class="step" id="step9">
+  
+<h1>💖</h1>
+
+    <p>
+
+I know there may be days when everything feels heavy or uncertain, and I can't promise I'll always have the right words.
+
+</p>
+
+    <button onclick="next(10)">
+Just One More →
+</button>
+
+</div>
+
+  <div class="step" id="step10">
+
+    <h1>💖</h1>
+
+    <p>
+
+But I can promise this, I am not going anywhere.
+
+</p>
+
+    <button onclick="next(11)">
+Almost There →
+</button>
+
+</div>
+
+  <div class="step" id="step11">
+
+    <h1>💖</h1>
+
+    <p>
+
+I might complain sometimes, or have days when I'm tired too. But at the end of the day, I'm still here. And I'm not going anywhere.
+
+</p>
+
+    <button onclick="next(12)">
+Just One More Page →
+</button>
+
+</div>
+
+  <div class="step" id="step12">
+
+    <h1>💖</h1>
+
+    <p>
+
+I'll be here on your good days, your difficult days, and even on the days when you don't know what you're feeling. You don't have to earn my presence or apologize for how you're doing.
+
+</p>
+
+     <button onclick="next(13)">
+One Last Thing →
+</button>
+
+</div>
+
+  <div class="step" id="step13">
+
+    <h1>💖</h1>
+
+    <p>
+
+Take things one step, one breath, one day at a time. And whenever you feel like the world is too much, remember that you can always lean on me.
+
+</p>
+
+     <button onclick="next(14)">
+Just a Teeny Tiny Bit →
+</button>
+
+</div>
+
+  <div class="step" id="step14">
+
+    <h1>💖</h1>
+
+    <p>
+
+You're important to me. No matter what happens, no matter how messy things get, I'll still be here. 🤍
+
+</p>   
+    
+     <button onclick="next(15)">
+Finish Reading →
+</button>
+
+</div>
+
+  <div class="step" id="step15">
+    
+<p style="font-size:1.5rem;">
+
+Keep this hug.
+
+Keep these flowers.
+
+Keep smiling.
+
+The world is better with you in it.
+
+💐
+
+</p>
+
+<footer>
+
+I love you! 💖
+
+</footer>
+
+</div>
+
+</div>
+
+<script>
+
+function next(number){
+
+document.querySelectorAll(".step").forEach(x=>x.classList.remove("show"));
+
+document.getElementById("step"+number).classList.add("show");
+
+if(number==3){
+
+setTimeout(()=>{
+
+document.querySelector("#step3 .flowers").innerHTML="🌿";
+
+},1000);
+
+setTimeout(()=>{
+
+document.querySelector("#step3 .flowers").innerHTML="🌷";
+
+},2000);
+
+setTimeout(()=>{
+
+document.querySelector("#step3 .flowers").innerHTML="🌹";
+
+},3000);
+
+setTimeout(()=>{
+
+document.querySelector("#step3 .flowers").innerHTML="💐";
+
+},4000);
+
+setTimeout(()=>{
+
+next(4);
+
+},5200);
+
+}
+
+}
+
+setInterval(()=>{
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML=Math.random()>0.5?"💖":"🌸";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.bottom="-50px";
+
+heart.style.fontSize=(20+Math.random()*20)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+
+heart.remove();
+
+},8000);
+
+},500);
+
+</script>
+
+</body>
+</html>
